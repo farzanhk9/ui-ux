@@ -1,4 +1,4 @@
-import 'package:flutter/material.dartt';
+import 'package:flutter/material.dart';
 
 void main() {
   runApp(const ShopApp());
